@@ -3,5 +3,9 @@
   "Assemblies": [
     "ShowHunger.dll"
   ],
-  "Dependencies": []
+  "Dependencies": [],
+  "SteamTags": [
+    "Quality of Life",
+    "1.0"
+  ]
 }
