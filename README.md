@@ -15,3 +15,8 @@ Thanks!
 
 # Source Code
 Source code is available on GitHub at https://github.com/NBKRedSpy/QM_ShowHunger
+
+## Change Log
+# 1.0.1
+* Fixed unnecessary files being included in the mod.
+
